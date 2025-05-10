@@ -4,6 +4,6 @@ VLib is at its core a library to help with interoperability between Valkyrien Sk
 
 Current capabilities:
 
-- [Placing Ships]()
+- [Placing Ships](https://github.com/jamesgreen26/vlib/wiki/Placing-Ships)
 - [Saving Ships]()
 - [Assembly]()
