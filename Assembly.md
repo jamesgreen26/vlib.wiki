@@ -1,1 +1,1 @@
-You can assemble ships by connectivity by calling ``VLibGameUtils.assembleByConnectivity()``. The usage of this feature might change in the future.
+You can assemble ships by connectivity by calling ``VLibGameUtils.assembleByConnectivity()``. This feature currently has bugs, and its usage might change in the future. It's currently available as a preview for the convenience of addon devs.
