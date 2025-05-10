@@ -1,0 +1,1 @@
+You can assemble ships by connectivity by calling ``VLibGameUtils.assembleByConnectivity()``. The usage of this feature might change in the future.
